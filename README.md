@@ -80,15 +80,15 @@ enuOUT = 1
 Текущая конфигурация:
 
 ```text
-1 Dopamine Input
+1 Input
        ↓
-3 Hidden
+3 Dopamine Hidden
        ↓
-2 Hidden
+2 Dopamine Hidden
        ↓
-3 Hidden
+3 Dopamine Hidden
        ↓
-1 Dopamine Output
+1 Dopamine Output <= Dopamine Input
 ```
 
 Конфигурация:
